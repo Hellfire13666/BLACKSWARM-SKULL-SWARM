@@ -46,6 +46,209 @@ Or use **Code → Download ZIP** on GitHub, extract it, and run `bash RUN-BLACKS
 
 **Want the Cockpit directly?** Run `bash OPEN-SWARM-COCKPIT.sh`. The browser opens **only** when you explicitly select [20] or run the direct Cockpit launcher. Menu [6] still prints the local URL without opening a browser.
 
+## ☣️ Guest HEXCODEX // EASY FOUR
+
+Use the original v0.6.5 runner on Linux or Ubuntu WSL. Requires Git, Bash and Python 3. No replacement application.
+
+```bash
+git clone https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM.git "$HOME/BLACKSWARM-SKULL-SWARM"
+cd "$HOME/BLACKSWARM-SKULL-SWARM"
+mkdir -p "$HOME/.local/bin" && (set -C; printf '%s\n' '#!/bin/sh' 'exec bash "$HOME/BLACKSWARM-SKULL-SWARM/RUN-BLACKSWARM.sh" "$@"' > "$HOME/.local/bin/blackswarm") && chmod +x "$HOME/.local/bin/blackswarm"
+PATH="$HOME/.local/bin:$PATH" blackswarm --color always
+```
+
+### 📋 One paste
+
+```bash
+git clone https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM.git "$HOME/BLACKSWARM-SKULL-SWARM" && cd "$HOME/BLACKSWARM-SKULL-SWARM" && mkdir -p "$HOME/.local/bin" && (set -C; printf '%s\n' '#!/bin/sh' 'exec bash "$HOME/BLACKSWARM-SKULL-SWARM/RUN-BLACKSWARM.sh" "$@"' > "$HOME/.local/bin/blackswarm") && chmod +x "$HOME/.local/bin/blackswarm" && PATH="$HOME/.local/bin:$PATH" blackswarm --color always
+```
+
+Fresh guest setup only. If a checkout or launcher already exists, use the original runner instead; the commands intentionally refuse to overwrite an existing launcher. For subsequent launches, ensure `$HOME/.local/bin` is on PATH.
+
+```bash
+blackswarm --color always
+```
+
+## 🎮 Twenty original menu recipes
+
+Start BLACKSWARM first. Enter each number at the **BLACKSWARM menu**, not at the Bash prompt. These are the actual menu controls, not invented CLI flags. Saved-session features require an existing session; use [3] to find its ID. For live academic research use ordinary topics such as astronomy or ecology.
+
+### 01 // PUBLIC RESEARCH
+
+```text
+1
+```
+
+Enter a topic such as astronomy, accept default providers, select a link cap and focused mode.
+
+### 02 // OFFLINE DEMO
+
+```text
+2
+```
+
+Explore seven illustrative URLs without a live search.
+
+### 03 // SESSION HISTORY
+
+```text
+3
+```
+
+Read saved session IDs.
+
+### 04 // SHOW LINKS
+
+```text
+4
+```
+
+Choose an existing session to print its selected URLs.
+
+### 05 // EXPORT
+
+```text
+5
+```
+
+Choose an existing session and CSV, JSON or HTML; writes a local report.
+
+### 06 // LOCAL DASHBOARD
+
+```text
+6
+```
+
+Print the local dashboard URL; no automatic browser opening.
+
+### 07 // EXCLUDED CANDIDATES
+
+```text
+7
+```
+
+Inspect candidates excluded from a saved research session.
+
+### 08 // EXAMPLE DESK
+
+```text
+8
+```
+
+Read the built-in examples.
+
+### 09 // CONSTELLATION
+
+```text
+9
+```
+
+Review saved source, topic and domain breakdowns.
+
+### 10 // SESSION DELTA
+
+```text
+10
+```
+
+Choose two existing research sessions to compare.
+
+### 11 // NAVIGATOR
+
+```text
+11
+```
+
+Choose a session, then [5] Quick Find to search stored titles.
+
+### 12 // BOOKMARKS
+
+```text
+12
+```
+
+Review saved favorites and notes.
+
+### 13 // COLLECTIONS
+
+```text
+13
+```
+
+Review local collections and tags.
+
+### 14 // VAULT GUARD
+
+```text
+14
+```
+
+Inspect backup status; only confirm a backup if intended.
+
+### 15 // SOURCE PULSE
+
+```text
+15
+```
+
+Review provider contributions in a saved session.
+
+### 16 // QUALITY LAB
+
+```text
+16
+```
+
+Inspect stored candidate relevance scores.
+
+### 17 // INTENT LENS
+
+```text
+17
+```
+
+Preview whole-query ranking without resaving.
+
+### 18 // PRECISION LENS
+
+```text
+18
+```
+
+Preview title-first ranking.
+
+### 19 // CONCEPT BRIDGE
+
+```text
+19
+```
+
+Review related-title concept previews.
+
+### 20 // SWARM COCKPIT
+
+```text
+20
+```
+
+Explicitly opens the local graphical interface. Ctrl+C stops its server.
+
+### Bonus // Exit
+
+```text
+0
+```
+
+### Bonus // Offline test suite
+
+From the checkout directory:
+
+```bash
+python3 -m unittest discover -s tests -q
+```
+
+Menu recipes are based on the existing v0.6.5 manual; guest setup and runtime have not been independently tested here.
+
 ## 💜 Meet the Swarm Cockpit
 
 ![Actual BLACKSWARM Cockpit interface, local offline screenshot; no live results depicted](assets/BLACKSWARM-COCKPIT-PREVIEW.webp)
